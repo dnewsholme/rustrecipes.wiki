@@ -29,6 +29,12 @@ Open **Probe** (`/combustion`) from the sidebar or mobile bottom bar:
 - **Smart Cook Controls** — Quick `°C`/`°F` unit toggle, Screen Wake Lock while connected, stale-reading warnings (>20s), live temp in the browser tab title, multi-probe stream picker, quick **Mark Pulled / Rest** inside the Pull card, rest/carryover timer, `sessionStorage` refresh persistence, confirm before **Discard**, collapsible **`+ Note / Rating`** above **End & Save Cook**, and **All Sensors (T1–T8)** toggle.
 - **Unassigned History & Cook Notes** — Ending a cook with no recipe selected saves it to **Unassigned History**. From **Cook Histories**, filter by `All | Unassigned`, edit star ratings and notes inline, view graphs, delete entries, or **move** a cook to any recipe without duplicating it.
 
+## Cooking History, Insights & Customizable Layout
+- **Cooking History (`/history`)** — Lists every past cooked recipe with date & time, `All | With Probe | Unassigned` filters, inline ratings/notes, and expandable Combustion charts.
+- **Insights & Fun Stats Tab** — Current & longest streaks, favorite day/time, highest peak temp, biggest carryover, weekday/month charts, rating distribution, Combustion telemetry averages, and **Nutrition Snapshot** (per-serving calorie & macro averages).
+- **Auto-Link Probe Cooks** — Hourly scheduled job (`cook_log_merge` in **Admin → Scheduled Jobs**) automatically matches unassigned probe cooks to nearby Meal Plan logs within 12 hours by timestamp and merges them without duplicates.
+- **Tabbed Settings & Navigation Customization** — Open **Settings → Layout** to hide unused sections, reorder the desktop sidebar via drag-and-drop or `↑`/`↓`, customize the mobile bottom bar shortcuts, or reset layout to defaults (synced to your account via `user_preferences`).
+
 ## Organization, Sharing & Printing
 - **Collections / Cookbooks** — Group recipes into custom collections (optionally shared with your household) and filter by collection pills on the home screen.
 - **Grid vs. List View** — Toggle between photo cards and a dense list view on the home screen.
