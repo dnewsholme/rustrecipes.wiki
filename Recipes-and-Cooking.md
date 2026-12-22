@@ -22,11 +22,12 @@ Open **Import Recipe** from the toolbar:
 
 ## Combustion Inc. Live Probe & Cook History
 Open **Probe** (`/combustion`) from the sidebar or mobile bottom bar:
-- **Live Monitoring** — Connect via **Bluetooth** (default Passive BLE broadcast listening alongside the Combustion app), **Scan Nearby** (in-page MeatNet device list with signal quality), or **Live Stream** (remote viewing from a phone relay proxy or script via `/api/v1/combustion/live`).
-- **Probe Settings Drawer** — Click **Settings** to access **Connect via Bluetooth (GATT)**, **Include Display / Booster (MeatNet)**, prediction mode, and SafeCook controls.
-- **Smart Cook Controls** — Includes quick `°C`/`°F` unit toggle, Screen Wake Lock while connected, stale-reading warnings (>20s), multi-probe stream picker, pull target progress & rate-of-rise, rest/carryover timer, `sessionStorage` refresh persistence, and **All Sensors (T1–T8)** toggle.
-- **Desktop Chrome Note** — Experimental `requestLEScan()` may reject the permission prompt on desktop Chrome; use **Bluetooth** (with **Settings → Connect via Bluetooth (GATT)** fallback if broadcasts are blocked) or **Live Stream** from your phone.
-- **Cook Histories Tab** — Browse, search, view inline graphs, associate to recipes, or delete saved Combustion cooks.
+- **Live Monitoring** — **Bluetooth / Pair New** tries **GATT** first on all platforms for full SafeCook, settings, device info, and historic log sync support; on Android it automatically falls back to **Passive BLE** if GATT is unavailable. You can also use **Scan Nearby** (Android main row, experimental under Settings on desktop) or **Live Stream** (remote viewing from a phone relay proxy or script via `/api/v1/combustion/live`).
+- **Automatic Historic Log Catch-Up** — Automatically downloads missing onboard probe records over GATT UART (`0x03`/`0x04`) when a gap (≥20s or >5 sequence numbers) occurs after disconnecting or sleeping. Manual **Catch Up / Sync Logs** is also available under **Settings → Connection & Info**.
+- **Probe Telemetry & Safety** — Live **SafeCook** status banner and star marker on the chart when **Safe** is reached, binary **Battery** status (`OK` / `Low`), **Overheating Sensors (`T1–T8`)** warning banner, Probe # / Color ID, Error mode alert, explicit **GATT Connected / Connecting / Reconnecting / Disconnected** state badge, plus Device Info (`0x180A`: Serial, HW/FW) and Session ID / Sample Period.
+- **Simplified Settings Drawer** — Split into **Cook Config** (quick pull presets, Prediction, SafeCook) and **Connection & Info** (GATT connect/reconnect, Sync Logs, MeatNet toggle, Device Info).
+- **Smart Cook Controls** — Quick `°C`/`°F` unit toggle, Screen Wake Lock while connected, stale-reading warnings (>20s), live temp in the browser tab title, multi-probe stream picker, quick **Mark Pulled / Rest** inside the Pull card, rest/carryover timer, `sessionStorage` refresh persistence, confirm before **Discard**, collapsible **`+ Note / Rating`** above **End & Save Cook**, and **All Sensors (T1–T8)** toggle.
+- **Unassigned History & Cook Notes** — Ending a cook with no recipe selected saves it to **Unassigned History**. From **Cook Histories**, filter by `All | Unassigned`, edit star ratings and notes inline, view graphs, delete entries, or **move** a cook to any recipe without duplicating it.
 
 ## Organization, Sharing & Printing
 - **Collections / Cookbooks** — Group recipes into custom collections (optionally shared with your household) and filter by collection pills on the home screen.
