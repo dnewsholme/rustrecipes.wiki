@@ -8,7 +8,7 @@
 - Full Cook Stats, Streaks & Nutrition Insights now live on the **Cooking History** page (`/history`).
 
 ## Recently Made (Cook Log)
-- Ticking a planned meal as made automatically logs a cook entry (deduplicated within 12 hours).
+- Ticking a planned meal as made automatically logs a cook entry (deduplicated within 12 hours); unticking it removes that auto-logged entry (preserving any entry that already has a rating or attached Combustion telemetry).
 - **Recently Made** updates immediately upon ticking and includes a trash icon on each row to delete entries directly.
 
 ## Household Sharing

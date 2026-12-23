@@ -8,8 +8,12 @@
 - **Site Settings** — Configure `site_title`, custom logo URL/upload, default theme accent color, maintenance banner, runtime log level, upload/thumbnail settings, CORS origins, and rate limits.
 - **Logs** — Live application logs and persistent Audit Trail (oldest at top, newest at bottom).
 - **Exports & Backups** — On-demand SQLite backups and full recipe ZIP export/import.
-- **Scheduled Jobs** — Manage cron-like background jobs (backups, thumbnail backfill, HTML entity cleanup) with filtering and manual run feedback.
-- **MCP Server** — View connected OAuth 2.1 clients and MCP activity logs.
+- **Scheduled Jobs** — Manage all 14 background jobs grouped by category (`Recipes & AI`, `Media & Images`, `Cooking`, `System & Security`) with status/category filter pills, search, aligned card actions, and expandable run history logs:
+  - `sqlite_backup` (includes `PRAGMA integrity_check` verification and retention pruning), `sqlite_optimize`, `expired_token_cleanup`, `audit_log_prune`, `job_log_prune`
+  - `thumbnail_backfill` (**Rebuild All**), `external_image_cache`, `orphaned_upload_cleanup`
+  - `recipe_entity_cleanup`, `recipe_intro_cleanup`, `recipe_nutrition_backfill` (**Recalculate All** via `?force=true`), `recipe_tag_backfill`, `aisle_backfill`
+  - `cook_log_merge` (hourly auto-linking of unassigned Combustion probe cooks to nearby Meal Plan logs)
+- **MCP Server** — View the dynamically counted **38 MCP tools**, client config snippet, connected OAuth 2.1 clients, and persistent MCP activity logs.
 - **About** — Build-time component and version summary.
 
 ## Gemini Integration Details
