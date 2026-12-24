@@ -29,6 +29,12 @@ Open **Probe** (`/combustion`) from the sidebar or mobile bottom bar:
 - **Smart Cook Controls** — Quick `°C`/`°F` unit toggle, Screen Wake Lock while connected, stale-reading warnings (>20s), live temp in the browser tab title, multi-probe stream picker, quick **Mark Pulled / Rest** inside the Pull card, rest/carryover timer, `sessionStorage` refresh persistence, confirm before **Discard**, collapsible **`+ Note / Rating`** above **End & Save Cook**, and **All Sensors (T1–T8)** toggle.
 - **Unassigned History & Cook Notes** — Ending a cook with no recipe selected saves it to **Unassigned History**. From **Cook Histories**, filter by `All | Unassigned`, edit star ratings and notes inline, view graphs, delete entries, or **move** a cook to any recipe without duplicating it.
 
+### Android Companion App (`rustrecipes-android`)
+For reliable **native Android `BluetoothGatt`**, screen-off background cooking, and **Android 16+ Live Updates** (status bar pill showing core temp & predicted ETA), install the companion app from https://github.com/dnewsholme/rustrecipes-android/releases (or add the repo to **Obtainium** for automatic updates):
+- Prompts for your self-hosted HTTPS RustRecipes URL on first launch (changeable anytime under **Probe → Settings → Connection & Info → Server URL**).
+- Uses native Android `BluetoothGatt` and `BluetoothLeScanner` automatically for both **Bluetooth** and **Scan Nearby** (bypassing Chromium's Android 17 Web Bluetooth bug).
+- Loads the live web UI directly from your server, so frontend/recipe/chart updates deploy automatically without updating the APK.
+
 ## Cooking History, Insights & Customizable Layout
 - **Cooking History (`/history`)** — Lists every past cooked recipe with date & time, `All | With Probe | Unassigned` filters, inline ratings/notes, and expandable Combustion charts.
 - **Insights & Fun Stats Tab** — Current & longest streaks, favorite day/time, highest peak temp, biggest carryover, weekday/month charts, rating distribution, Combustion telemetry averages, and **Nutrition Snapshot** (per-serving calorie & macro averages).

@@ -6,6 +6,7 @@
 - **OIDC (e.g. Pocket ID)** & **Google OAuth** — Configure via environment variables or **Admin Panel → OIDC & Auth**.
   - Supports **group-based admin mapping**, **backchannel logout**, and **Linked Accounts** (`?link=1`).
   - Automatically syncs profile avatars (`picture` claim) from OIDC/Google into the account button.
+  - **Android App Passkey Login** — The `rustrecipes-android` companion app opens `/login/oidc?mobile=1` and `/login/google?mobile=1` in a **Chrome Custom Tab** so passkeys (e.g. Pocket ID) work natively, then redirects back via `rustrecipes://auth/callback` to hand the `admin_session` cookie into the app's WebView.
 
 ## Two-Factor Authentication (TOTP MFA)
 - Enable under **Settings → Two-Factor Authentication** with any authenticator app (QR code + 8 single-use SHA-256 recovery codes).
