@@ -3,5 +3,6 @@
 - [Authentication & Security](Authentication-and-Security)
 - [Recipes & Cooking](Recipes-and-Cooking)
 - [Meal Planning & Shopping](Meal-Planning-and-Shopping)
+- [Android App](Android-App)
 - [Admin & Operations](Admin-and-Operations)
 - [Development & Testing](Development-and-Testing)
